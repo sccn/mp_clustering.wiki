@@ -10,7 +10,7 @@ pairwise distance matrix using [Affinity Propagation](http://www.psi.toronto.edu
 Invoke the MP clustering graphic interface by using menu item
 <span style="color: brown">Study → Affinity Product clustering → Cluster Components</span> will open the following window.
 
-![Image:Popmpcluster.png](/assets/images/Popmpcluster.png)
+[[https://github.com/sccn/mp_clustering/blob/master/mpt-gui1.png]]
 
 Here you can specify the number of clusters and control the effect of
 equiv. dipole distances in the clustering by setting the 'Relative
